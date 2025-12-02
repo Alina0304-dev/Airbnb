@@ -1,0 +1,18 @@
+Alina Khaibrakhmanova
+
+The purpose of my project is really personal for me because I used to live in Airbnb when I went abroad to another country.
+So when I saw this dataset, I immediately chose it. It is a really huge one, with lots of data in it, like 79 columns.
+
+I will first make an exploratory analysis: price, type of housing. After that, I want to see the influence of the host and the geography.
+Then I would like to check the influence of customer evaluations and which parameters are the most requested. To finish,
+I could also check, if possible, the influence of the years—whether there is more or less affluence depending on the period.
+Then, if I have enough time based on what I learned before, I would like to make a predictive model: if we can predict the price of an apartment or if we can predict if it’s going to be liked.
+
+-----------------------------------------
+Datasets:
+Los Angeles Airbnb Data (June 2025)
+path:
+https://www.kaggle.com/datasets/wafaaalayoubi/los-angeles-airbnb-data-june-2025?resource=download
+
+
+
